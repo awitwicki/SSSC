@@ -1,0 +1,1 @@
+{"cases": [{"args": ["Rf", "Gf", "Bf", "(None)", "(None)", "IMX571"], "expected": "f33a9e78"}, {"args": ["Ha", "OIII", "SII", "L-eXtreme", "(None)", "  ASI2600MC  "], "expected": "efd892b3"}, {"args": ["R", "G", "B", "", "", ""], "expected": "ccd6afc6"}]}
